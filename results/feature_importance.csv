@@ -1,0 +1,54 @@
+Feature,Importance
+HasLongContract,0.3924
+InternetService_Fiber optic,0.0809
+OnlineSecurity_No,0.0444
+Contract_Two year,0.0443
+TechSupport_No,0.0332
+StreamingMovies_Yes,0.0281
+InternetService_DSL,0.027
+tenure,0.0245
+StreamingTV_Yes,0.0241
+Contract_One year,0.0229
+PaymentMethod_Electronic check,0.019
+PhoneService_No,0.0184
+MonthlyCharges,0.0172
+TotalCharges,0.0144
+PaperlessBilling_No,0.0139
+StreamingTV_No,0.0128
+MultipleLines_No,0.0127
+InternetService_No,0.0125
+SpendPerMonth,0.012
+PaymentMethod_Mailed check,0.0119
+Dependents_No,0.0111
+OnlineBackup_No,0.0108
+MultipleLines_Yes,0.0105
+TechSupport_Yes,0.01
+gender_Female,0.0099
+TenureGroup_Regular,0.0094
+DeviceProtection_No,0.0091
+StreamingMovies_No,0.0079
+TenureGroup_Experienced,0.0079
+Partner_No,0.0072
+ServiceCount,0.0072
+PaymentMethod_Bank transfer (automatic),0.007
+PaymentMethod_Credit card (automatic),0.0069
+SeniorCitizen,0.0058
+OnlineBackup_Yes,0.0052
+OnlineSecurity_Yes,0.0038
+DeviceProtection_Yes,0.0037
+MultipleLines_No phone service,0.0
+PhoneService_Yes,0.0
+Dependents_Yes,0.0
+Partner_Yes,0.0
+gender_Male,0.0
+IsNewCustomer,0.0
+OnlineSecurity_No internet service,0.0
+OnlineBackup_No internet service,0.0
+StreamingTV_No internet service,0.0
+TechSupport_No internet service,0.0
+DeviceProtection_No internet service,0.0
+StreamingMovies_No internet service,0.0
+PaperlessBilling_Yes,0.0
+Contract_Month-to-month,0.0
+TenureGroup_Loyal,0.0
+TenureGroup_New,0.0
